@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hackclient",
+  "version": "${version}",
+  "name": "Hack Client",
+  "description": "Modulos client-side: fly, mira customizada, jump reset e W-tap.",
+  "authors": ["voce"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.hackclient.HackClient"]
+  },
+  "mixins": ["hackclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
